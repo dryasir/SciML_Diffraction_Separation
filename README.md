@@ -7,7 +7,7 @@ This repository contains the code for the paper *"Physics-Informed Scientific Ma
 The workflow traces three generations of diffraction separation:
 
 1. **PWD**: classical plane-wave destruction (Fomel, 2002; Fomel et al., 2007)
-2. **OPWD**: optimal plane-wave destruction, with a five-point maximally flat filter and coarse-to-fine optimal Gauss–Newton slope estimation (Bashir et al., in review)
+2. **OPWD**: optimal plane-wave destruction, with a five-point maximally flat filter and coarse-to-fine optimal Gauss–Newton slope estimation (Bashir et al.,)
 3. **OPWD-informed SciML** (this work): a U-Net trained on a physics-based diffraction simulator, with the five-point OPWD destructor as a differentiable loss and label-free, physics-constrained adaptation to field data
 
 Everything runs in a single Jupyter notebook in pure Python. No Madagascar installation is needed.
