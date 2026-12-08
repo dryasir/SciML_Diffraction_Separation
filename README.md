@@ -2,7 +2,7 @@
 
 **Physics-informed scientific machine learning for seismic diffraction separation and imaging: coupling optimal plane-wave destruction (OPWD) with deep learning**
 
-This repository contains the code for the paper *"Physics-Informed Scientific Machine Learning for Seismic Diffraction Separation and Imaging: Coupling OPWD With Deep Learning"* (Y. Bashir, submitted to *Computers & Geosciences*).
+This repository contains the code for the paper *"Physics-Informed Scientific Machine Learning for Seismic Diffraction Separation and Imaging: Coupling OPWD With Deep Learning"*
 
 The workflow traces three generations of diffraction separation:
 
